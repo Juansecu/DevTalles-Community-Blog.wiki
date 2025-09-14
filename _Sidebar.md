@@ -13,3 +13,8 @@
         - [Commit Message Standards](commit-message-standards)
 
 - [Database Migrations](database-migrations)
+- Setting Up
+
+    - Setting Up OAuth Providers
+
+        - [Setting Up Discord OAuth2](setting-up-discord-oauth2)
