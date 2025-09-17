@@ -10,6 +10,7 @@
         - [Configuring Cloudflare R2 Bucket](#configuring-cloudflare-r2-bucket)
             - [Add custom domain](#add-custom-domain)
             - [Add CORS policy](#add-cors-policy)
+    - [Creating Cloudflare Turnstile Widget](#creating-cloudflare-turnstile-widget)
 </details>
 
 In order to set up the necessary Cloudflare infrastructure by the application, you can use any of the following methods:
@@ -129,3 +130,41 @@ it is necessary to apply the following configurations to the bucket:
 4. Set your desired CORS Policy and click the `Save` button.
 
     ![Cloudflare R2 Bucket Add CORS Policy Form](images/cloudflare-r2-bucket-add-cors-policy-form.png 'Cloudflare R2 Bucket Add CORS Policy Form')
+
+### Creating Cloudflare Turnstile Widget
+
+1. In the sidebar, expand the option `R2 object storage`, and click the `Overview` sub-option.
+
+    ![Cloudflare Turnstile Menu](images/cloudflare-turnstile-menu.png 'Cloudflare Turnstile Menu')
+2. Click the `Add widget` button.
+
+    ![Create Cloudflare Turnstile Widget Button](images/cloudflare-turnstile-add-widget-button.png 'Create Cloudflare Turnstile Widget Button')
+3. Fill in the name for the new Cloudflare Turnstile widget.
+
+    ![Cloudflare Turnstile Widget Name Field](images/cloudflare-turnstile-name-field.png 'Cloudflare Turnstile Widget Name Field')
+4. Now add the hostnames where your Cloudflare Turnstile widget will be added.
+
+    1. Click the `Add Hostnames` button.
+
+        ![Cloudflare Turnstile Add Hostnames Button](images/cloudflare-turnstile-add-hostnames-button.png 'Cloudflare Turnstile Add Hostnames Button')
+    2. Type in the hostname you want to use your Cloudflare Turnstile widget on,
+       and then click the `Add` button,
+       or select any domain you are already managing with Cloudflare.
+
+        ![Cloudflare Turnstile Add Hostname Button](images/cloudflare-turnstile-add-hostname-button.png 'Cloudflare Turnstile Add Hostname Button')
+
+        **Note:** Only add `localhost` for local development.
+        Never use it for production environments.
+
+    3. Once you're done adding the desired hostnames, click the `Add` button.
+
+        ![Cloudflare Turnstile Finish Adding Hostnames Button](images/cloudflare-turnstile-finish-adding-hostnames-button.png 'Cloudflare Turnstile Finish Adding Hostnames Button')
+
+5. Select the widget mode, so Cloudflare Turnstile
+   knows how it must be displayed on your websites.
+
+    ![Cloudflare Turnstile Mode](images/cloudflare-turnstile-mode.png 'Cloudflare Turnstile Mode')
+
+6. Click the `Create` button.
+
+    ![Cloudflate Turnstile Create Button](images/cloudflare-turnstile-create-button.png 'Cloudflate Turnstile Create Button')
